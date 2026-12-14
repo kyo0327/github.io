@@ -1,0 +1,85 @@
+
+/* サイト全体 */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #101522;
+    color: white;
+    font-family: sans-serif;
+    line-height: 1.8;
+}
+
+/* ヘッダー */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #171f30;
+}
+
+header h2 {
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* トップ画面 */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-color: #1b2b42;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    color: #63c7d8;
+    letter-spacing: 3px;
+}
+
+/* 各項目 */
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #63c7d8;
+}
+
+/* フッター */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #171f30;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
