@@ -101,3 +101,61 @@ footer {
     object-fit: cover;
     border-radius: 8px;
 }
+
+/* プロフィール全体 */
+.profile-card {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 40px 30px;
+
+    background-color: #191919;
+    border: 1px solid #383838;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+/* プロフィール画像 */
+.profile-icon {
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid #20DDE0;
+    box-shadow: 0 0 15px #20DDE055;
+}
+
+/* 名前 */
+.profile-name {
+    color: white;
+    font-size: 28px;
+    margin: 20px 0 5px;
+}
+
+/* 職種 */
+.profile-role {
+    color: #20DDE0;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 所属 */
+.profile-info {
+    text-align: left;
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+    padding: 15px 0;
+    color: #cccccc;
+}
+
+/* 一言説明 */
+.profile-message {
+    margin-top: 20px;
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: left;
+}
